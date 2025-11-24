@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 int main (){
-    printf("Said bang imo pesona jago banget");
+    printf("Satu kata, JAWA adalah kunci");
 
     return 0;
 }
