@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main (){
-    printf("Satu kata, JAWA adalah kunci");
+    printf("Cukup deh ngatain JAWA, kasian mereka");
 
     return 0;
 }
