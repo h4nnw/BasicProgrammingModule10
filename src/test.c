@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main (){
-    printf("karena depok kita menjadi JAWA");
+    printf("Cukup deh ngatain JAWA, kasian mereka");
 
     return 0;
 }
